@@ -8,6 +8,8 @@ The **GM Toolkit** is a utility module with tweaks, enhancements and macros to h
 
 **Foundry VTT:** [Module Page](https://foundryvtt.com/packages/wfrp4e-gm-toolkit/)
 
+**Additional:** Requirements | Conflicts
+
 ## Features
 
 - Token Hud Extensions 
