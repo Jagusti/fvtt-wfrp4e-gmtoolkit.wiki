@@ -15,6 +15,7 @@
   - [Reset Fortune](reset-fortune)
   - [Simply d100](simply-d100)
 - Other
+  - [Styling](styling)
 
 ## Reference
 - [Code Repository](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/) 
