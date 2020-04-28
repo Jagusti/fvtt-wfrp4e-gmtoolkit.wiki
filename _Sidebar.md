@@ -1,4 +1,4 @@
-## [Getting Started]
+## Getting Started
 - [Installation](getting-started)
 - [Manifest](https://raw.githubusercontent.com/Jagusti/fvtt-wfrp4e-gmtoolkit/master/module.json)
 - [Requirements](home#requirements)
