@@ -11,7 +11,7 @@
   - [Add XP](add-xp)
   - [Advantage Macros](advantage-suite)
   - [Set Token Vision and Light](set-token-vision-light)
-  - [Pull Everyone to Scene](pull-to-scene)
+  - [Pull Everyone to Scene](pull-everyone-to-scene)
   - [Reset Fortune](reset-fortune)
   - [Simply d100](simply-d100)
 - Other
