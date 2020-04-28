@@ -1,10 +1,13 @@
 ## What this does
 
-- Adds Run distance to Token Hud, including tooltips for Move value, plus Walk and Run mode distances.
-- Adds Initiative to Token Hud, including tooltip for Agility values.
+- Adds **Run** distance to Token Hud, including tooltips for Move value, plus Walk and Run mode distances.
+- Adds **Initiative** to Token Hud, including tooltip for Agility values.
   - Initative and Agility are only displayed in active scenes.
-- Adds Fortune, Resolve, and Corruption to Token Hud, including tooltips for Fate, Resilience and Sin values respectively.
+- Adds **Fortune**, **Resolve**, and **Corruption** to Token Hud, including tooltips for Fate, Resilience and Sin values respectively.
   - These are only displayed for player characters.
+- **Condition** menu: 
+  - repositions this to avoid overlapping with the Initiative hud extension.
+  - alters the styling to make condition icons more visible.
 - Right click a token to bring up the extended token hud info. 
 
 ### NPCs and Creatures (Inactive Scenes)
