@@ -1,7 +1,7 @@
 ## Installation Instructions
 
 1. Add via Add-on Modules tab of Foundry VTT setup 
-   - Filter Packages: GM Toolkit 
+   - Filter Packages: GM Toolkit (WFRP 4e)
    - Manifest URL: https://raw.githubusercontent.com/Jagusti/fvtt-wfrp4e-gmtoolkit/master/module.json
 
 2. Activate the module on a per-World basis. 
