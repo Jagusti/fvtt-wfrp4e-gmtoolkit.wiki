@@ -4,7 +4,8 @@
    - Filter Packages: GM Toolkit 
    - Manifest URL: https://raw.githubusercontent.com/Jagusti/fvtt-wfrp4e-gmtoolkit/master/module.json
 
-2. Activate the module on a per-World basis. Launch the game as GM and enable through `Settings` > `Manage Modules` > `GM Toolkit (WFRP 4e)`. 
+2. Activate the module on a per-World basis. 
+   - Launch the game as GM and enable through `Settings` > `Manage Modules` > `GM Toolkit (WFRP 4e)`. 
 
 
 ## Macros
