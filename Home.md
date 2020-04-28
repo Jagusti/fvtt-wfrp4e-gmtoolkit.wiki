@@ -8,16 +8,21 @@ The **GM Toolkit** is a utility module with tweaks, enhancements and macros to h
 
 **Foundry VTT:** [Module Page](https://foundryvtt.com/packages/wfrp4e-gm-toolkit/)
 
-**Additional:** Requirements | Conflicts
+**Requirements**
+- [Foundry VTT](https://foundryvtt.com): Version 0.5.5 or higher
+- [WFRP4e for FVTT](https://foundryvtt.com/packages/wfrp4e/): Version 1.3 or higher
+- [Furnace](https://foundryvtt.com/packages/furnace/): required for [Set Token Vision and Light](macro-set-token-vision-light) macro
+
+**Additional:** [Conflicts](conflicts)
 
 ## Features
 
-- Token Hud Extensions 
+- [Token Hud Extensions](token-hud-extensions) 
 - Macros
-  - Add XP
-  - Advantage Macros
-  - Set Token Vision and Light
-  - Pull Everyone to Scene
-  - Reset Fortune
-  - Simply d100
+  - [Add XP](macro-add-xp)
+  - [Advantage Macros](macro-advantage-suite)
+  - [Set Token Vision and Light](macro-set-token-vision-light)
+  - [Pull Everyone to Scene](macro-pull-to-scene)
+  - [Reset Fortune](macro-reset-fortune)
+  - [Simply d100](macro-simply-d100)
 - Other
