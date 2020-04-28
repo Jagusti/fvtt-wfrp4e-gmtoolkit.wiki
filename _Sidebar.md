@@ -21,4 +21,4 @@
 - [Backlog](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/issues) 
 - [Current Focus](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/projects/1) 
 - [Changelog](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/CHANGELOG.md)
-- [Package Home](https://foundryvtt.com/packages/wfrp4e-gm-toolkit/)
+- [Module Home](https://foundryvtt.com/packages/wfrp4e-gm-toolkit/)
