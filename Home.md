@@ -24,5 +24,5 @@ The **GM Toolkit** is a utility module with tweaks, enhancements and macros to h
   - [Set Token Vision and Light](macro-set-token-vision-light)
   - [Pull Everyone to Scene](macro-pull-to-scene)
   - [Reset Fortune](macro-reset-fortune)
-  - [Simply d100](macro-simply-d100)
+  - [Simply d100](simply-d100)
 - Other
