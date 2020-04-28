@@ -13,7 +13,7 @@
 - Macro functionality needs to be imported via `Compendiums` > `Macro` > `GM Toolkit`.
 - Any imported macros will appear in the Macro Directory, accessed via the Macro Hotbar.
 
-## Settings
+## Module Settings
 
 - There are no module settings for the GM Toolkit (WFRP 4e).
 
