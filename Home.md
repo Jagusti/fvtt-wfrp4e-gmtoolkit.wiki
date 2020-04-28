@@ -4,14 +4,15 @@ The **GM Toolkit** is a utility module with tweaks, enhancements and macros to h
 
 **Installation:** [Setup Notes](getting-started) | [Manifest](https://raw.githubusercontent.com/Jagusti/fvtt-wfrp4e-gmtoolkit/master/module.json)
 
-**Project:** [Code Repository](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/) | [Issues](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/issues) | [Current Focus](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/projects/1) | [Changelog](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/CHANGELOG.md)
-
-**Foundry VTT:** [Module Page](https://foundryvtt.com/packages/wfrp4e-gm-toolkit/)
-
 **Requirements**
 - [Foundry VTT](https://foundryvtt.com): Version 0.5.5 or higher
 - [WFRP4e for FVTT](https://foundryvtt.com/packages/wfrp4e/): Version 1.3 or higher
-- [Furnace](https://foundryvtt.com/packages/furnace/): required for [Set Token Vision and Light](macro-set-token-vision-light) macro
+- [Furnace](https://foundryvtt.com/packages/furnace/): required for [Set Token Vision and Light](set-token-vision-light) macro
+
+
+**Project:** [Code Repository](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/) | [Issues](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/issues) | [Current Focus](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/projects/1) | [Changelog](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/CHANGELOG.md)
+
+**Foundry VTT:** [Module Page](https://foundryvtt.com/packages/wfrp4e-gm-toolkit/)
 
 **Additional:** [Conflicts](conflicts)
 
