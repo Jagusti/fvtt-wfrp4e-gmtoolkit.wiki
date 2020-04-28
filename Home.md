@@ -19,7 +19,7 @@ The **GM Toolkit** is a utility module with tweaks, enhancements and macros to h
 
 - [Token Hud Extensions](token-hud-extensions) 
 - Macros
-  - [Add XP](macro-add-xp)
+  - [Add XP](add-xp)
   - [Advantage Macros](macro-advantage-suite)
   - [Set Token Vision and Light](macro-set-token-vision-light)
   - [Pull Everyone to Scene](macro-pull-to-scene)
