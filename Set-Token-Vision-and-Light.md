@@ -6,7 +6,7 @@ Opens a dialog for quickly changing vision and lighting parameters of the select
 - Light sources include candles, Davrich lamps, torches and Storm Lantern (shuttered, narrowbeam and widebeam). 
 - Additional light emission sources include Petty Magic, Witchlight, Glowing Skin and Ablaze condition. 
 
-Notes:
+### Notes
 - Light ranges provided in the rulebook are interpreted as dim at full range, and bright to half range.
 - Ranges are provided in yards rather than grid spaces, and assume that the grid distance is also set to yards. 
 - `Normal` sight assumes a 2yd vision range. If you prefer zero distance vision, you should use the `No Vision` option.
