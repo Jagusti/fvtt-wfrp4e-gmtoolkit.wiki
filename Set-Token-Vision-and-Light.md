@@ -23,8 +23,7 @@ Opens a dialog for quickly changing vision and lighting parameters of the select
 ## Conflicts / Known Issues
 
 - Requires the [Furnace module](https://foundryvtt.com/packages/furnace/) by KaKaRoTo#4756.
-- `No Vision` sets vision to 0, but this will be superceded by any light source / emit value the token has. 
-
+- `No Vision` sets vision distance to 0 yards, but any light source / emit value the token has (or that is in line of sight) will still provide illumination that the player will be able to see. 
 
 ## Notes
 - [Source](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/scripts/macros/set-token-vision-light.js).
