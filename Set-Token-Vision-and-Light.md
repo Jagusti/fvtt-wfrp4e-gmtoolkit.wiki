@@ -12,13 +12,11 @@ Notes:
 - `Normal` sight assumes a 2yd vision range. If you prefer zero distance vision, you should use the `No Vision` option.
 - Light and vision can be set for multiple selected tokens simultaneously. 
 
-![](uploads/set-token-vision-light_2-0.gif)
-
 ### Options
 
-![](uploads/set-token-vision-light_vision-options_2-0.gif)
+![](uploads/set-token-vision-light_vision-options_2-0.png)
 
-![](uploads/set-token-vision-light_light-sources_2-0.gif)
+![](uploads/set-token-vision-light_light-sources_2-0.png)
 
 ## Conflicts / Known Issues
 
