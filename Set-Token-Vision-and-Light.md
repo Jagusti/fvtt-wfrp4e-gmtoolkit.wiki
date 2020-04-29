@@ -14,8 +14,10 @@ Notes:
 
 ### Options
 
+#### Vision Type
 ![](uploads/set-token-vision-light_vision-options_2-0.png)
 
+#### Light Sources
 ![](uploads/set-token-vision-light_light-sources_2-0.png)
 
 ## Conflicts / Known Issues
