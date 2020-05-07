@@ -12,8 +12,12 @@
 ## Macros
 
 - Non-macro functionality is automatically available once the module is enabled. 
+
 - Macro functionality needs to be imported via `Compendiums` > `Macro` > `GM Toolkit`.
+
 - Any imported macros will appear in the Macro Directory, accessed via the Macro Hotbar.
+
+  ![uploads/macro-directory-hotbar.png](uploads/macro-directory-hotbar.png)
 
 ## Module Settings
 
