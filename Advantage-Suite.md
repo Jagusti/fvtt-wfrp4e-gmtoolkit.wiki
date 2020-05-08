@@ -12,7 +12,7 @@ Notes:
 
 ## Conflicts / Known Issues
 - None
-- ~~It is possible to reduce advantage to below zero~~. Fixed 2.1
+- ~~It is possible to reduce advantage to below zero~~. Fixed 0.2.1
 
 ## Source
 
