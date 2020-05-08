@@ -11,34 +11,12 @@ Notes:
 - Applies to player characters, non-player characters and creatures.
 
 ## Conflicts / Known Issues
-- It is possible to reduce advantage to below zero. 
+- None
+- ~~It is possible to reduce advantage to below zero~~. Fixed 2.1
 
 ## Source
 
-### Add Advantage
+- [Add Advantage](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/scripts/macros/add-advantage.js)
+- [Clear Advantage](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/scripts/macros/clear-advantage.js)
+- [Reduce Advantage](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/scripts/macros/reduce-advantage.js)
 
-```
-/* Increases Advantage for the selected token by 0 */
-
-actor.update({"data.status.advantage.value" : Number(actor.data.data.status.advantage.value)+1})
-ui.notifications.notify(`Advantage increased by 1 to ${actor.data.name}`)
-```
-
-### Reduce Advantage
-
-```
-/* Reduces Advantage for the selected token by 1 */
-
-actor.update({"data.status.advantage.value" : Number(actor.data.data.status.advantage.value)-1})
-ui.notifications.notify(`Advantage reduced by 1 for ${actor.data.name}`)
-
-```
-
-### Clear Advantage
-
-```
-/* Resets Advantage for the selected token to 0 */
-
-actor.update({"data.status.advantage.value" : 0})
-ui.notifications.notify(`Advantage reset to 0 for ${actor.data.name}`)
-```
