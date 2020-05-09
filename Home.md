@@ -10,7 +10,7 @@ The **GM Toolkit** is a utility module with tweaks, enhancements and macros to h
 - [Furnace](https://foundryvtt.com/packages/furnace/): required for [Set Token Vision and Light](set-token-vision-light) macro
 
 
-**Project:** [Code Repository](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/) | [Issues](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/issues) | [Current Focus](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/projects/1) | [Changelog](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/CHANGELOG.md)
+**Project:** [Code Repository](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/) | [Issues](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/issues) | [Roadmap](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/milestones) | [Changelog](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/CHANGELOG.md)
 
 **Foundry VTT:** [Module Page](https://foundryvtt.com/packages/wfrp4e-gm-toolkit/)
 
