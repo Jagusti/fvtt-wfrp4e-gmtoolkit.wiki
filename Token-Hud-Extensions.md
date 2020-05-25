@@ -15,7 +15,7 @@
 - Right click a token to bring up the extended token hud info. 
   - Primary characteristic values are displayed (Run, Initiative, Fortune, Resolve, Corruption and Perception).
   - Hover over icons to see alternative characteristic values (Move and Walk, Agility, Fate, Resilience, Sin and Intuition respectively).
-- Use mouse and key combinations to trigger interactions
+- Use mouse and key combinations to trigger interactions. Typical interaction patterns are:
   - Double-click to roll related tests and tables for primary characteristics.
   - `ALT` and double-click to roll related tests and tables for non-primary characteristics
   - Right-click to adjust characteristic values.
