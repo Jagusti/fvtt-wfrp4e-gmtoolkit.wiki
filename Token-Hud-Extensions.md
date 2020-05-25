@@ -70,16 +70,16 @@
 
 #### Perception
 
-| Interaction             | Effect                   |
-| ----------------------- | ------------------------ |
-| `CTRL` + `Double-click` | Roll **Perception** test |
-| `ALT` + `Double-click`  | Roll **Intuition** test  |
+| Interaction             | Effect                                                       |
+| ----------------------- | ------------------------------------------------------------ |
+| `CTRL` + `Double-click` | Roll **Perception** test, including those granted for, eg, *Acute Sense*  (WFRP p132) and *Second Sight* (WFRP p144). |
+| `ALT` + `Double-click`  | Roll **Intuition** test, including those granted for, eg, *Detect Artefact*  (WFRP p135), *Holy Visions* (WFRP p138), *Nose for Trouble* (WFRP p141), *Second Sight* (WFRP p144), and *Sixth Sense* (WFRP p145). |
 
 #### Initiative
 
 | Interaction             | Effect                                                       |
 | ----------------------- | ------------------------------------------------------------ |
-| `CTRL` + `Double-click` | Roll **Initiative** characteristic test                      |
+| `CTRL` + `Double-click` | Roll **Initiative** characteristic test.                     |
 | `ALT` + `Double-click`  | Roll **Agility** characteristic test, including for breaking Initiative tie-breakers (WFRP p156). |
 
 ## TODO: Images
