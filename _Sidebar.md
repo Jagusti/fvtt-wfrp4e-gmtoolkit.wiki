@@ -14,6 +14,7 @@
   - [Pull Everyone to Scene](pull-everyone-to-scene)
   - [Reset Fortune](reset-fortune)
   - [Simply d100](simply-d100)
+  - [Toggle Scene Vision and Light](toggle-scene-vision-light)
 - Other
   - [Styling](styling)
 

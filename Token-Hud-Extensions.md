@@ -77,10 +77,11 @@
 
 #### Initiative
 
-| Interaction             | Effect                                                       |
-| ----------------------- | ------------------------------------------------------------ |
-| `CTRL` + `Double-click` | Roll **Initiative** characteristic test.                     |
-| `ALT` + `Double-click`  | Roll **Agility** characteristic test, including for breaking Initiative tie-breakers (WFRP p156). |
+| Interaction                       | Effect                                                       |
+| --------------------------------- | ------------------------------------------------------------ |
+| `CTRL` + `Double-click`           | Roll **Initiative** characteristic test.                     |
+| `CTRL` + `SHIFT` + `Double-click` | Roll **Track** test.                                         |
+| `ALT` + `Double-click`            | Roll **Agility** characteristic test, including for breaking Initiative tie-breakers (WFRP p156). |
 
 ## TODO: Images
 
@@ -101,8 +102,8 @@
 ![](uploads/token-hud-ext_pc-initiative-active_0-2.png)
 
 ## Conflicts
-- Visual conflict with the tooltip feature of **Virtual Tabletop Assets - Party Overview**. 
-  - [Workaround](conflicts#virtual-tabletop-assets---party-overview).
+- Visual conflict with the tooltip feature of **Virtual Tabletop Assets - Party Overview**: [workaround](conflicts#virtual-tabletop-assets---party-overview).
+- Other modules that alter token hud or hover behaviour may also visually conflict (such as **Health Estimate**).
 
 ## Notes
 - [Source](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/scripts/token-hud-extension.js)
