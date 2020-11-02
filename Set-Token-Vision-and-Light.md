@@ -29,7 +29,7 @@ Opens a dialog for quickly changing vision and lighting parameters of the select
 
 #### Light Sources
 
-![](uploads/set-token-vision-light_light-sources_0-6.png) 
+![](uploads/set-token-vision-light_light-sources_0-6_annotated.png) 
 
 - Light source ranges provided in the rulebook are interpreted as dim at full range.
 - Pre-defined token settings for each of the light emission options are as below.  
