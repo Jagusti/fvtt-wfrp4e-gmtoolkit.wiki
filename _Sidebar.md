@@ -10,9 +10,10 @@
 - Macros
   - [Add XP](add-xp)
   - [Advantage Macros](advantage-suite)
-  - [Set Token Vision and Light](set-token-vision-and-light)
+  - [End of Session Routine](Session-End.md)
   - [Pull Everyone to Scene](pull-everyone-to-scene)
   - [Reset Fortune](reset-fortune)
+  - [Set Token Vision and Light](set-token-vision-and-light)
   - [Simply d100](simply-d100)
   - [Toggle Scene Vision and Light](toggle-scene-vision-light)
 - Other
