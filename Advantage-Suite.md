@@ -16,7 +16,7 @@ Notes:
 
 ### Automatically Reset Advantage
 
-Adds a module setting that (independently of the macros) can be configured to automatically clear advantage of all tokens in the scene, at
+Adds a module setting that (independently of the macros) can be configured to automatically clear advantage of all tokens in the scene, at:
 
 - both start and end of combat (default module behaviour)
 - start of combat encounter only

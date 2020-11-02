@@ -1,13 +1,13 @@
-The **GM Toolkit** is a utility module with tweaks, enhancements and macros to help GMs with game management when running [Warhammer Fantasy Roleplay (4e)](https://github.com/CatoThe1stElder/WFRP-4th-Edition-FoundryVTT) sessions in [Foundry Virtual Tabletop](https://foundryvtt.com/). 
+The **GM Toolkit** is a utility module with tweaks, enhancements and macros to help GMs with game management when running [Warhammer Fantasy Roleplay (4e)](https://foundryvtt.com/packages/wfrp4e/) sessions in [Foundry Virtual Tabletop](https://foundryvtt.com/). 
 
 ## References
 
 **Installation:** [Setup Notes](getting-started) | [Manifest](https://raw.githubusercontent.com/Jagusti/fvtt-wfrp4e-gmtoolkit/master/module.json)
 
 **Requirements**
-- [Foundry VTT](https://foundryvtt.com): Version 0.5.5 or higher
-- [WFRP4e for FVTT](https://foundryvtt.com/packages/wfrp4e/): Version 1.3 or higher
-- [Furnace](https://foundryvtt.com/packages/furnace/): Version 1.7 or higher required for most macros. 
+
+- [Foundry VTT](https://foundryvtt.com): Version 0.7.5 or higher
+- [WFRP4e for FVTT](https://foundryvtt.com/packages/wfrp4e/): Version 2.2.1 or higher
 
 
 **Project:** [Code Repository](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/) | [Issues](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/issues) | [Roadmap](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/milestones) | [Changelog](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/CHANGELOG.md)
@@ -28,3 +28,5 @@ The **GM Toolkit** is a utility module with tweaks, enhancements and macros to h
   - [Simply d100](simply-d100)
 - Other
   - [Styling](styling)
+
+Macro icons are adapted from [game-icons.net](https://game-icons.net).

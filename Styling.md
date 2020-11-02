@@ -8,3 +8,4 @@
 
 ## Token Hud
 - The `margin-top` setting for Token Hud icons is fixed, which causes a misalignment for Token Hud Extension buttons. This is automatically set to keep middle alignment. 
+- Condition status is realigned to avoid placement conflict with Initiative and Agility Token Hud Extensions 

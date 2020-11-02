@@ -6,7 +6,7 @@
 
 2. Activate the module on a per-World basis. 
    - Launch the game as GM.
-   - Enable through `Settings` > `Manage Modules` > `GM Toolkit (WFRP 4e)`. 
+   - Enable through `Game Settings` > `Manage Modules` > `GM Toolkit (WFRP 4e)`. 
 
 ## Macros
 
@@ -14,7 +14,7 @@
 - Macro functionality needs to be imported via `Compendiums` > `Macro` > `GM Toolkit`.
 - Any imported macros will appear in the Macro Directory, accessed via the Macro Hotbar.
 
-  ![uploads/macro-directory-hotbar.png](uploads/macro-directory-hotbar.png)
+  ![uploads/macro-directory-hotbar.png](uploads/macro-directory-hotbar_0-6.png)
 
 ## Upgrading
 
@@ -24,4 +24,6 @@
 
 ## Module Settings
 
-- There are no module settings for the GM Toolkit (WFRP 4e).
+- Multiple options are available to tailor how GM Toolkit supports your gameplay preferences. 
+- Adjust the options with Foundry VTT through  `Game Settings` > `Configure Settings` > `Module Settings` > `GM Toolkit (WFRP 4e)`. 
+- See [Settings](Settings.md) for details. 
