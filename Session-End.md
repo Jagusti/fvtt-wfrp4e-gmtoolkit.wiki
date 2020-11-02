@@ -5,7 +5,10 @@ A single macro to make it easier to process end of session admin.  Trigger the m
 - Run the Reset Fortune macro.
 - Run the Add XP macro.
 - Pause the game.
-- TODO: Optionally export the chat log. 
+
+TODO: 
+- Optionally export the chat log. 
+- Apply Between Sessions landing scene. See [#43](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/issues/43).
 
 ### Notes
 
