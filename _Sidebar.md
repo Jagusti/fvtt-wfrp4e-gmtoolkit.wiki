@@ -15,7 +15,7 @@
   - [Reset Fortune](reset-fortune)
   - [Set Token Vision and Light](set-token-vision-and-light)
   - [Simply d100](simply-d100)
-  - [Toggle Scene Vision and Light](toggle-scene-vision-light)
+  - [Toggle Scene Vision and Light](toggle-scene-vision-and-light)
 - Other
   - [Styling](styling)
 
