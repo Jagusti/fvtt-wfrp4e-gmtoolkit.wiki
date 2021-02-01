@@ -23,11 +23,9 @@ Opens a dialog for quickly changing vision and lighting parameters of the select
 | ------------ | ---------------------- | ------------------------- | ------------------------------------------------------------ |
 | Normal       | 5                      | 0                         | Default DimSight distance can be adjusted by GM in module settings. BrightSight is cleared in favour of using BrightLight source range. |
 | Blinded      | 0                      | 1                         | BrightSight range is applied assuming the character is exposed to dazzling blindness conditions. True blindness may be better represented with the `No Vision` option. |
-| Night Vision* | 20 per Rank + DimLight | 20 per Rank               | WFRP4e p141 and p339. Described as clear visibility, so BrightSight is set based on 20 yards per Talent Rank. Further DimSight is based on available light source to reflect effective extension of illumination distance of light sources. |
+| Night Vision | 20 per Rank + DimLight | 20 per Rank               | WFRP4e p141 and p339. Described as clear visibility, so BrightSight is set based on 20 yards per Talent Rank. Further DimSight is based on available light source to reflect effective extension of illumination distance of light sources. <br /> Night Vision requires that Darkness Level in the scene is at less than 100% or the token is emitting light (DimLight > 0) or global illumination is on for the scene (or any combination of these conditions). |
 | Dark Vision  | 120                    | 0.5 x DimSight            | WFRP4e p339. Equivalent to daylight. BrightSight is set as half DimLight. <br />Default DimSight distance can be adjusted by GM in module settings. |
 | No Vision    | 0                      | 0                         | For use in pitch dark situations without ambient light. Clears token light emission ranges as well as sight. |
-
-\* Night Vision requires that Darkness Level in the scene is at less than 100% or the token is emitting light (DimLight > 0) or global illumination is on for the scene.
 
 #### Light Sources
 
