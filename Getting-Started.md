@@ -26,4 +26,4 @@
 
 - Multiple options are available to tailor how GM Toolkit supports your gameplay preferences. 
 - Adjust the options with Foundry VTT through  `Game Settings` > `Configure Settings` > `Module Settings` > `GM Toolkit (WFRP 4e)`. 
-- See [Settings](Settings.md) for details. 
+- See [Settings](Settings) for details. 

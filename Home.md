@@ -22,7 +22,7 @@ The **GM Toolkit** is a utility module with tweaks, enhancements and macros to h
 - Macros
   - [Add XP](add-xp)
   - [Advantage Macros](advantage-suite)
-  - [End of Session Routine](Session-End.md)
+  - [End of Session Routine](session-end)
   - [Pull Everyone to Scene](pull-everyone-to-scene)
   - [Reset Fortune](reset-fortune)
   - [Set Token Vision and Light](set-token-vision-and-light)
