@@ -39,7 +39,7 @@ Opens a dialog for quickly changing vision and lighting parameters of the select
 | Matches | Dim Radius: 5<br />Bright Radius: 2 | type: “torch”, <br />intensity: 3,<br />speed: 8 | colour: #ffaa00<br />intensity: 0.2 | Matches are available as trappings for various careers, but no lighting information is provided in the standard rules. |
 | Candle                     | Dim Radius: 10<br />Bright Radius: 5 | type: “torch”, <br />intensity: 8,<br />speed: 8 | colour: #ffaa00<br />intensity: 0.3 | WFRP4e p309.                                                 |
 | Davrich Lamp               | Dim Radius: 10<br />Bright Radius: 5                         | type: “torch”, <br />intensity: 4,<br />speed: 4 | colour: #ffaa00<br />intensity: 0.4 | WFRP4e p309. Same range as *Candle*, with bright flare in explosive gases. |
-| Torch                      | Dim Radius: 15<br />Bright Radius: 7.5                       | type: “torch”, <br />intensity: 7,<br />speed: 7    | colour: #ffaa00<br />intensity: 0.5  | Not defined. Assumed to be between *Lantern* and *Candle*, based on Petty Magic *Light* spell description. |
+| Torch                      | Dim Radius: 15<br />Bright Radius: 7.5                       | type: “torch”, <br />intensity: 7,<br />speed: 7    | colour: #ffaa00<br />intensity: 0.5  | Not defined.(*) Assumed to be between *Lantern* and *Candle*, based on Petty Magic *Light* spell description. |
 | Lantern                | Dim Radius: 20<br />Bright Radius: 10 | type: “torch”, <br />intensity: 1,<br />speed: 2 | colour: #ffcc66<br />intensity: 0.7 | WFRP4e p309.                                                 |
 | Storm Lantern (Broadbeam) | Dim Radius: 20<br />Bright Radius: 10 | type: “torch”, <br />intensity: 1,<br />speed: 1 | colour: #ffcc66<br />intensity: 0.5 | WFRP4e p309.                                                 |
 | Storm Lantern (Narrowbeam) | Dim Radius: 30<br />Bright Radius: 20<br />Emission Angle: 60 | type: “torch”, <br />intensity: 1,<br />speed: 1 | colour: #ffcc66<br />intensity: 0.7 | WFRP4e p309.                                                 |
@@ -49,6 +49,8 @@ Opens a dialog for quickly changing vision and lighting parameters of the select
 | Ablaze                 | Dim Radius: 15<br />Bright Radius: 7.5 | type: “torch”, <br />intensity: 9,<br />speed: 5 | colour: #ff7733<br />intensity: 0.5 | WFRP4e p167. No range specified. Assumed as equivalent to a *Torch*. No allowance made for size of affected character or number of *Ablaze* conditions in effect. |
 | Pha’s Protection           | Dim Radius: WP Bonus<br />Bright Radius: WP Bonus | type: “sunburst”, <br />intensity: 4,<br />speed: 4 | colour: #ffddbb<br />intensity: 0.6 | WFRP4e p253. Range based on caster’s Willpower Bonus. |
 | Soulfire               | Dim Radius: 15<br />Bright Radius: 7.5 | type: “fog”, <br />intensity: 7,<br />speed: 7 | colour: #ff7733<br />intensity: 0.5 | WFRP4e p235. No range specified. Described as equivalent to *Ablaze* condition, with the caster bathed in unholy flames in the colour of their Lore. |
+
+(*) The [Unofficial FAQ](https://docs.google.com/document/d/1HGKAP-IbHodpm4Cmdn98HUhJwG-J7nZg-iTliDDlZSM/edit#heading=h.iimqe81krmle) suggests 20 yards illumination for a torch, which would pitch it the same as a lantern. 
 
 ## Conflicts / Known Issues
 
