@@ -6,9 +6,10 @@ The **GM Toolkit** is a utility module with tweaks, enhancements and macros to h
 
 **Requirements**
 
-- [Foundry VTT](https://foundryvtt.com): Version 0.7.5 or higher
-- [WFRP4e for FVTT](https://foundryvtt.com/packages/wfrp4e/): Version 2.2.1 or higher
+- [Foundry VTT](https://foundryvtt.com): Version 0.7.6 - 0.7.10
+- [WFRP4e for FVTT](https://foundryvtt.com/packages/wfrp4e/): Version 3.4.1 - 3.6.2
 
+Compatibility with FVTT v0.8.x and WFRP 4.x is in progress on the `v8comp` branch. 
 
 **Project:** [Code Repository](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/) | [Issues](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/issues) | [Roadmap](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/milestones) | [Changelog](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/CHANGELOG.md)
 
@@ -26,6 +27,7 @@ The **GM Toolkit** is a utility module with tweaks, enhancements and macros to h
   - [Pull Everyone to Scene](pull-everyone-to-scene)
   - [Reset Fortune](reset-fortune)
   - [Set Token Vision and Light](set-token-vision-and-light)
+  - [Send Dark Whispers](send-dark-whispers) ()
   - [Simply d100](simply-d100)
   - [Toggle Scene Vision and Light](toggle-scene-vision-light)
 - Other

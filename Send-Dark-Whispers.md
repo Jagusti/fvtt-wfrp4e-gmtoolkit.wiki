@@ -33,3 +33,6 @@ Adds user configuration options to
 
 Source
 - [Source](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/scripts/macros/dark-whispers.js)
+
+## History
+- Version 0.6.2. Initial release. 
