@@ -11,6 +11,7 @@
   - [Add XP](add-xp)
   - [Advantage Macros](advantage-suite)
   - [End of Session Routine](session-end)
+  - [Make Secret Party Test](make-secret-party-test)
   - [Pull Everyone to Scene](pull-everyone-to-scene)
   - [Reset Fortune](reset-fortune)
   - [Send Dark Whispers](send-dark-whispers)
