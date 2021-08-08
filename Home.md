@@ -2,14 +2,15 @@ The **GM Toolkit** is a utility module with tweaks, enhancements and macros to h
 
 ## References
 
-**Installation:** [Setup Notes](getting-started) | [Manifest](https://raw.githubusercontent.com/Jagusti/fvtt-wfrp4e-gmtoolkit/master/module.json)
+**Installation:** [Setup Notes](getting-started) | [Manifest](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/module.json)
 
 **Requirements**
 
-- [Foundry VTT](https://foundryvtt.com): Version 0.7.6 - 0.7.10
-- [WFRP4e for FVTT](https://foundryvtt.com/packages/wfrp4e/): Version 3.4.1 - 3.6.2
+Version 0.7.0 requires
+- [Foundry VTT](https://foundryvtt.com): Version 0.8.8+
+- [WFRP4e for FVTT](https://foundryvtt.com/packages/wfrp4e/): Version 4.0.6+
 
-Compatibility with FVTT v0.8.x and WFRP 4.x is in progress on the `v8comp` branch. 
+If you are using earlier versions of WFRP4e (3.4.1 - 3.6.2) and Foundry (0.7.10), then you should use [v0.6.3](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/releases/tag/v0.6.3) of the GM Toolkit.
 
 **Project:** [Code Repository](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/) | [Issues](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/issues) | [Roadmap](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/milestones) | [Changelog](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/CHANGELOG.md)
 
@@ -24,6 +25,7 @@ Compatibility with FVTT v0.8.x and WFRP 4.x is in progress on the `v8comp` branc
   - [Add XP](add-xp)
   - [Advantage Macros](advantage-suite)
   - [End of Session Routine](session-end)
+  - [Make Secret Party Test](make-secret-party-test)
   - [Pull Everyone to Scene](pull-everyone-to-scene)
   - [Reset Fortune](reset-fortune)
   - [Set Token Vision and Light](set-token-vision-and-light)

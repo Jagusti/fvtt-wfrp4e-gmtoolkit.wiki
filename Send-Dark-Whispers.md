@@ -7,7 +7,7 @@
 
 ### Macro 
 - Macro returns a dialog box with options to 
-  - select characters to target
+  - select player characters to target
   - describe the conditions of the dark whisper (pre=populated with a randomised generic suggestion)
 - By default, all characters in the party can be targeted (ie, appear in the list for selection) regardless of whether controlling players are logged in . The macro command accepts the following parameters to filter the target list 
   - `formDarkWhispers('all');`: default option
@@ -24,9 +24,7 @@ Adds user configuration options to
 - set default filter for character list, ie:, all, absent or present. 
 - choose tone of dark whisper message that appears to players
   - **taunt:** "The Dark Gods can see you are troubled. For a discrete favour they can unburden you of 1 Corruption. {dark whisper message} What harm can it do? Take the offer and step back from the brink of Chaos."
-  - **threat:** 
-"Dark Whispers Linger In Your Ears ... Do not in any way reveal that you have received this message. {dark whisper message} If you do as directed, your Corruption total will be reduced by 1."
-
+  - **threat:** "Dark Whispers Linger In Your Ears ... Do not in any way reveal that you have received this message. {dark whisper message} If you do as directed, your Corruption total will be reduced by 1."
 
 
 ## Conflicts
@@ -36,3 +34,4 @@ Source
 
 ## History
 - Version 0.6.2. Initial release. 
+- Version 0.7.0. Only player characters can be sent whispers, rather than player controlled vehicle or creature actors. 

@@ -1,6 +1,7 @@
 ## What this does
 
-- Adds **Run** distance to Token Hud, including tooltips for Move value, plus Walk and Run mode distances.
+- Adds **Run** distance to Token Hud, including tooltips for Move value, plus Walk, Run and Swim mode distances. 
+  - Only the base **Move** value is shown for vehicles. 
 - Adds **Initiative** to Token Hud, including tooltip for Agility values.
   - Initiative and Agility are only displayed in active scenes.
 - Adds **Fortune**, **Resolve**, **Corruption** and **Perception** to Token Hud, including tooltips for Fate, Resilience, Sin and Intuition values respectively.
@@ -10,7 +11,7 @@
   - repositions to avoid overlapping with the Initiative hud extension.
   - alters the styling to make condition icons more visible.
 
-## Usage
+## Usage Patterns
 
 - Right click a token to bring up the extended token hud info. 
   - Primary characteristic values are displayed (Run, Initiative, Fortune, Resolve, Corruption and Perception).
@@ -33,6 +34,7 @@
 | `CTRL` + `SHIFT` + `Double-click`         | Roll **Drive** test                                          |
 | `ALT` + `SHIFT` + `Double-click`          | Roll **Ride** test                                           |
 | `CTRL` + `ALT` + `SHIFT` + `Double-click` | Roll **Swim** test                                           |
+
 #### Resolve
 
 | Interaction              | Effect                                                       |
@@ -107,3 +109,6 @@
 
 ## Notes
 - [Source](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/scripts/token-hud-extension.js)
+
+## History
+- Version 0.7.0. Vehicle actors are handled separately to character, npc and creature actors. 
