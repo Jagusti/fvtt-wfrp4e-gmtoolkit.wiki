@@ -6,9 +6,9 @@ The **GM Toolkit** is a utility module with tweaks, enhancements and macros to h
 
 **Requirements**
 
-Version 0.7.0 requires
-- [Foundry VTT](https://foundryvtt.com): Version 0.8.8+
-- [WFRP4e for FVTT](https://foundryvtt.com/packages/wfrp4e/): Version 4.0.6+
+Version 0.8.0 requires
+- [Foundry VTT](https://foundryvtt.com): Version 0.8.8 - 0.8.9
+- [WFRP4e for FVTT](https://foundryvtt.com/packages/wfrp4e/): Version 4.0.6 - 4.3.1
 
 If you are using earlier versions of WFRP4e (3.4.1 - 3.6.2) and Foundry (0.7.10), then you should use [v0.6.3](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/releases/tag/v0.6.3) of the GM Toolkit.
 
@@ -25,6 +25,7 @@ If you are using earlier versions of WFRP4e (3.4.1 - 3.6.2) and Foundry (0.7.10)
   - [Add XP](add-xp)
   - [Advantage Macros](advantage-suite)
   - [End of Session Routine](session-end)
+  - [GM Toolbox](gm-toolbox)
   - [Make Secret Party Test](make-secret-party-test)
   - [Pull Everyone to Scene](pull-everyone-to-scene)
   - [Reset Fortune](reset-fortune)
