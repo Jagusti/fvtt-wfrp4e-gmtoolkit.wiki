@@ -61,7 +61,7 @@
 | Interaction                       | Effect                           |
 | --------------------------------- | -------------------------------- |
 | `CTRL` +  `Double-click`          | Roll for Physical Mutation       |
-| `CTRL` + `SHIFT` + `Double-click` | Roll for Mental Mutation         |
+| `SHIFT` + `Double-click`          | Roll for Mental Mutation         |
 | `ALT` + `Double-click`            | Roll **Pray** Test               |
 | `ALT` + `SHIFT` + `Double-click`  | Roll for Wrath of Gods           |
 | `CTRL` + `ALT` +  `Double-click`  | Roll d100 for **Little Prayers** |
