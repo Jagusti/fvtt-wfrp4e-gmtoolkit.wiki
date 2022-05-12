@@ -10,11 +10,11 @@
 - Macros
   - [Add XP](add-xp)
   - [Advantage Macros](advantage-suite)
-  - [End of Session Routine](session-end)
   - [Make Secret Party Test](make-secret-party-test)
   - [Pull Everyone to Scene](pull-everyone-to-scene)
   - [Reset Fortune](reset-fortune)
   - [Send Dark Whispers](send-dark-whispers)
+  - [Session Turnover](session-turnover)
   - [Set Token Vision and Light](set-token-vision-and-light)
   - [Simply d100](simply-d100)
   - [Toggle Scene Vision and Light](toggle-scene-vision-and-light)
