@@ -9,7 +9,7 @@ Adds a fixed amount of XP and logs a reason for award to all player-assigned cha
 - The XP shift can be altered in [user settings](#user-settings). Default is 20XP, in a range 0-200XP. 
 - The change and new amounts are confirmed in the chat log and the character's experience log.
 
-![Add XP](uploads/add-xp_093.mp4)
+![Add XP](uploads/add-xp_093.gif)
 
 ### User Settings
 
