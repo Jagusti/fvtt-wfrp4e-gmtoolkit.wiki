@@ -2,14 +2,14 @@
 
 ### Macro
 
-Adds a fixed amount of XP and logs a reason for award to all player-assigned characters or  just those targeted. 
+Adds a fixed amount of XP and logs a reason for award to all player-assigned characters or just those targeted. 
 
 - Multiple tokens can be targeted (not simply selected) at once, and each will be adjusted by the same XP, with the same reason recorded in their experience log.
 - If no tokens are targeted, then all player assigned characters are awarded. 
 - The XP shift can be altered in [user settings](#user-settings). Default is 20XP, in a range 0-200XP. 
 - The change and new amounts are confirmed in the chat log and the character's experience log.
 
-![Add XP](uploads/add-xp_0-2-1.gif)
+![Add XP](uploads/add-xp_093.mp4)
 
 ### User Settings
 
@@ -41,7 +41,7 @@ Notes:
   - **Caution:** In this way, *Current XP can fall below 0,* especially if more XP has been Spent than the Total. 
 - Experience points are rounded off to the nearest whole number.
 
-## Conflicts
+## Conflicts / Known Issues
 
 None.
 
@@ -51,4 +51,7 @@ None.
 
 ## History
 
-- Version 0.9.0. Added reason, including session reference and date  parameters. Moved configuration options to Session Management Settings. Removed need to target tokens, and only apply changes to player-assigned characters. 
+- Version 0.9.3. Fix compatibility with Advanced Macros module. 
+- Version 0.8. Add reason for experience, including session reference and date parameters. Moved configuration options to Session Management Settings. Removed need to target tokens, and only apply changes to player-assigned characters. List affected characters in dialog prior. Consolidated reporting message to single GM whisper in chat.
+- Version 0.5. Add module settings for default XP amount and optional prompt.
+- Version 0.1. Introduce Add XP macro.
