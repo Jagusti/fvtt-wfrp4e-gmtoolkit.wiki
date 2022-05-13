@@ -1,9 +1,9 @@
 ## What this does
 
-A single macro to make it easier to process end of session admin.  
+A single routine to make it easier to process end of session admin.  
 ### User Macro
 
-Trigger the macro to automatically
+Trigger the macro to automatically:
 
 1. Pause the game.
 2. Switch to holding scene for between sessions. See [#43](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/issues/43). (from v0.9)
@@ -51,6 +51,6 @@ The XP related options in Session Management Settings are used as part of the Ad
 
 ## History
 
-- Verion 0.6. Introduce End of Session Routine. 
-- Version 0.8. Rename from End of Session Routine to Session Turnover. Add session reference and holding page options. 
 - Version 0.9.3. Resolve conflict with Advanced Macros. 
+- Version 0.8. Rename from End of Session Routine to Session Turnover. Add session reference and holding page options. 
+- Verion 0.6. Introduce End of Session Routine. 
