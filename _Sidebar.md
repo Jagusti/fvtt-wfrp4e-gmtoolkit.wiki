@@ -20,6 +20,7 @@
   - [Simply d100](simply-d100)
   - [Toggle Scene Vision and Light](toggle-scene-vision-and-light)
   - [Toggle Compendium Pack Visibilty](toggle-compendium-pack-visibility)
+- [Toolkit Maintenance](toolkit-maintenance.md)
 - Other
   - [Styling](styling)
 

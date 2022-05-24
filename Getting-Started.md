@@ -8,19 +8,25 @@
    - Launch the game as GM.
    - Enable through `Game Settings` > `Manage Modules` > `GM Toolkit (WFRP 4e)`. 
 
-## Macros
+## Macros and Tables
 
-- Non-macro functionality is automatically available once the module is enabled. 
-- Macro functionality needs to be imported via `Compendiums` > `Macro` > `GM Toolkit`.
-- Any imported macros will appear in the Macro Directory, accessed via the Macro Hotbar.
+- Macro and table functionality needs to be imported from the GM Toolkit compendium, via either 
+  - the [Toolkit Maintenance](Toolkit-Maintenance.md) option (**recommended**)
+  - manually from `Compendiums` > `Macro` > `GM Toolkit`.
+  - manually from `Compendiums` > `RollTable` > `GM Toolkit`.
 
+- Any imported content will appear in
+  - *Tables*: the RollTable sidebar
+  - *Macros*: the Macro Directory, accessed via the Macro Hotbar.
   ![uploads/macro-directory-hotbar.png](uploads/macro-directory-hotbar_0-6.png)
+  
+- Non-macro functionality (such as Advantage Automation and the [Token Hud Extensions](Token-Hud-Extensions.md)) is automatically available once the module is enabled (though some may need to be explicitly enabled through Module Settings). 
 
 ## Upgrading
 
 - Revised macros will *not automatically* replace your existing GM Toolkit macros. 
-  - You will need to manually import the updated macros from the Macro Compendium into your Macro Directory to take advantage of the improvements. 
-  - Manually remove (or rename) the previous versions first to avoid confusion, as the old and new macros are named the same and it may look like you have duplicates in the Macro Directory. 
+  - You will need to import updated macros from the Macro Compendium to take advantage of the improvements. 
+  - The [Toolkit Maintenance](Toolkit-Maintenance.md) option can handle this straightforwardly, including removing previous versions to avoid conflice and confusion. 
 
 ## Module Settings
 
