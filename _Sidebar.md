@@ -10,6 +10,7 @@
 - Macros
   - [Add XP](add-xp)
   - [Advantage Macros](advantage-suite)
+  - [GM Toolbox](macro-toolbox)
   - [Make Secret Party Test](make-secret-party-test)
   - [Pull Everyone to Scene](pull-everyone-to-scene)
   - [Reset Fortune](reset-fortune)
@@ -18,6 +19,7 @@
   - [Set Token Vision and Light](set-token-vision-and-light)
   - [Simply d100](simply-d100)
   - [Toggle Scene Vision and Light](toggle-scene-vision-and-light)
+  - [Toggle Compendium Pack Visibilty](toggle-compendium-pack-visibility)
 - Other
   - [Styling](styling)
 
