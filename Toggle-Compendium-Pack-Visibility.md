@@ -16,7 +16,7 @@ There are no user configuration options for this macro.
 None.
 
 ## Source
-- [Toggle Compendium Pack Visibility](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/scripts/macros/toggle-compendiumpack-visibility.js).
+- [Toggle Compendium Pack Visibility](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/release/scripts/macros/toggle-compendium-pack-visibility.js).
 
 ## History
 
