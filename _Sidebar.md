@@ -21,7 +21,9 @@
   - [Toggle Scene Vision and Light](toggle-scene-vision-and-light)
   - [Toggle Compendium Pack Visibilty](toggle-compendium-pack-visibility)
 - [Toolkit Maintenance](toolkit-maintenance)
-- Other
+
+## Other
+  - [Settings](settings)
   - [Styling](styling)
 
 ## Reference
