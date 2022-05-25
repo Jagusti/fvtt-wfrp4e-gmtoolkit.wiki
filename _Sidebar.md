@@ -19,7 +19,7 @@
   - [Set Token Vision and Light](set-token-vision-and-light)
   - [Simply d100](simply-d100)
   - [Toggle Scene Vision and Light](toggle-scene-vision-and-light)
-  - [Toggle Compendium Pack Visibilty](toggle-compendium-pack-visibility)
+  - [Toggle Compendium Pack Visibility](toggle-compendium-pack-visibility)
 - [Token Hud Extensions](token-hud-extensions) 
 - [Toolkit Maintenance](toolkit-maintenance)
 
