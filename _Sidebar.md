@@ -6,7 +6,7 @@
 
 ## Features
 
-- [Token Hud Extensions](token-hud-extensions) 
+- [Advantage Handling](advantage-handling) 
 - Macros
   - [Add XP](add-xp)
   - [Advantage Macros](advantage-suite)
@@ -20,6 +20,7 @@
   - [Simply d100](simply-d100)
   - [Toggle Scene Vision and Light](toggle-scene-vision-and-light)
   - [Toggle Compendium Pack Visibilty](toggle-compendium-pack-visibility)
+- [Token Hud Extensions](token-hud-extensions) 
 - [Toolkit Maintenance](toolkit-maintenance)
 
 ## Other

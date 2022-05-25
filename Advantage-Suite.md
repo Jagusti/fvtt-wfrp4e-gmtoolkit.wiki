@@ -23,14 +23,14 @@ Adds a module setting that (independently of the macros) can be configured to au
 - end of combat encounter only 
 - not at all (uses default system behaviour)
 
-![](uploads/advantage-settings_0-5.png)
-
 Notes:
 
 - This GM Toolkit setting applies to *all tokens in the encounter scene*, not just those in the combat tracker. 
 - The default WFRP4e system behaviour is to automatically clear advantage for *all combatants only* when an encounter is ended. 
 - Start of combat is treated as when the `Begin Combat` button is pressed in the Combat Tracker.
 - End of combat is treated as when the `End Combat` button is pressed in the Combat Tracker.
+
+![](uploads/advantage-settings_0-5.png)
 
 ## Conflicts / Known Issues
 - None
