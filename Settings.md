@@ -3,19 +3,20 @@ Multiple options are available to tailor how GM Toolkit supports your gameplay p
 ## Configuring Module Settings
 - Adjust the options with Foundry VTT through  `Game Settings` > `Configure Settings` > `Module Settings` > `GM Toolkit (WFRP 4e)`. 
 - **Players and GMs** can set the following options. They only affect that user client. 
-  - *Enable Token Hid Extensions*
-  - *Always Show Initiative in Token Hud Extensions*
-- *All o*ther options can only be set by the **GM only** and affect the world (so, all connecting players). 
-
+  - *Enable Token Hud Extensions*
+- *All* other options can only be set by the **GM only** and affect the world (so, all connecting players). 
 
 ## Default Settings
 
-![](uploads/module-settings_0-6-0.png)
+![](uploads/module-settings_093.png)
+&nbsp;
+
+[NOTE: Details below are correct for v0.6.0, but need updating]
 
 | Setting                                       | Default | Notes                                                        |
 | --------------------------------------------- | ------- | ------------------------------------------------------------ |
 | Enable Token Hud Extension                    | True    | Players and GMs can show or hide the [Token Hud  Extension](Token-Hud-Extensions.md) on their own client. Enabling make tooltips for attributes and shortcuts for skill and other tests available through the Hud. |
-| Always Show Initiative in Token Hud Extension | True    | If disabled, Initiative and Agility tooltips and shortcuts are only available in active scenes. |
+|
 | Clear Advantage for all tokens                | Always  | This option can reset Advantage for all tokens in the viewed scene, including non-combatants, at the start and/or end of combat. <br />Note, regardless of the option selected, tracked combatants (who appear in the Combat Tracker) always have their Advantage reset to 0 when combat ends.<br />This option works independently of the [Advantage macros](Advantage-Suite.md). |
 | Pull Everyone to Scene                        | Never   | Applies to the [Pull Everyone to Scene](Pull-Everyone-to-Scene.md()) macro only. Optionally activates the scene after pull. |
 | Add XP                                        | 20      | Used with the [Add XP macro](Add-XP,md). This sets the default amount to add to characters when the macro is run. |
