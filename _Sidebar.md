@@ -20,6 +20,7 @@
   - [Simply d100](simply-d100)
   - [Toggle Scene Vision and Light](toggle-scene-vision-and-light)
   - [Toggle Compendium Pack Visibility](toggle-compendium-pack-visibility)
+- [Spectators](spectators) 
 - [Token Hud Extensions](token-hud-extensions) 
 - [Toolkit Maintenance](toolkit-maintenance)
 
