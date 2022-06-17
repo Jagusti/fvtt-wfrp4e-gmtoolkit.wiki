@@ -12,7 +12,7 @@ Adds a content maintenance option in module settings to easily re-import Toolkit
 
 ### User Settings
 
-Launch the maintnance dialog from the option in module settings to `Update GM Toolkit Content`. 
+Launch the maintenance dialog from the option in module settings to `Update GM Toolkit Content`. 
 
 ![Toolkit Maintenance Settings](uploads/toolkit-maintenance_settings_093.png)
 
