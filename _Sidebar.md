@@ -9,7 +9,7 @@
 - [Advantage Handling](advantage-handling) 
 - Macros
   - [Add XP](add-xp)
-  - [Advantage Macros](advantage-handling#advantage-suite)
+  - [Advantage Macros](advantage-handling#macros)
   - [GM Toolbox](macro-toolbox)
   - [Make Secret Party Test](make-secret-party-test)
   - [Pull Everyone to Scene](pull-everyone-to-scene)
