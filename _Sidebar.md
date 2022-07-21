@@ -5,13 +5,12 @@
 - [Conflicts](conflicts)
 
 ## Features
-
 - [Advantage Handling](advantage-handling) 
 - Macros
   - [Add XP](add-xp)
   - [Advantage Macros](advantage-handling#macros)
   - [GM Toolbox](macro-toolbox)
-  - [Make Secret Party Test](make-secret-party-test)
+  - [Group Test](group-test)
   - [Pull Everyone to Scene](pull-everyone-to-scene)
   - [Reset Fortune](reset-fortune)
   - [Send Dark Whispers](send-dark-whispers)
@@ -25,8 +24,9 @@
 - [Toolkit Maintenance](toolkit-maintenance)
 
 ## Other
-  - [Settings](settings)
-  - [Styling](styling)
+- [Group Selection](group-selection)
+- [Settings](settings)
+- [Styling](styling)
 
 ## Reference
 - [Code Repository](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/) 
