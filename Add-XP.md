@@ -51,6 +51,7 @@ None.
 
 ## History
 
+- Version 0.9.4. Convert to using GM Toolkit groups functionality: enforces requirement for characters to be assigned to players.
 - Version 0.9.3. Fix compatibility with Advanced Macros module. 
 - Version 0.8. Add reason for experience, including session reference and date parameters. Moved configuration options to Session Management Settings. Removed need to target tokens, and only apply changes to player-assigned characters. List affected characters in dialog prior. Consolidated reporting message to single GM whisper in chat.
 - Version 0.5. Add module settings for default XP amount and optional prompt.
