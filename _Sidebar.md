@@ -9,6 +9,7 @@
 - Macros
   - [Add XP](add-xp)
   - [Advantage Macros](advantage-handling#macros)
+  - [Check Conditions](check-conditions)
   - [GM Toolbox](macro-toolbox)
   - [Group Test](group-test)
   - [Pull Everyone to Scene](pull-everyone-to-scene)
