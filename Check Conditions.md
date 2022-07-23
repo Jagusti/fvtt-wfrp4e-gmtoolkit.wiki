@@ -23,7 +23,7 @@ There are no user settings for this macro.
 
 ## Conflicts / Known Issues
 
-None.
+* Cancelling a Broken test via the roll dialog aborts all subsequent checks. Workaround: set a high difficulty and/or negative modifier where an actor is considered not in a position to make a Broken test.
 
 ## Source
 - [Script](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/dev/scripts/macros/check-conditions.js).
