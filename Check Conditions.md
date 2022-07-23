@@ -1,6 +1,6 @@
 ## What this does 
 
-Processes conditions at the end of a combat round, applying Ablaze damage, carrying out condition related tests (Broken, Posioned, Stunned), and removing conditions where successful (as well as for Surprised).
+Process end of round condition checks. Automatically handle removal of Surprised condition, tests to remove Poisoned, Stunned and Broken conditions, and Ablaze damage (including to vehicles).
 
 ### Macro
 
