@@ -3,11 +3,11 @@
 Toggles lighting and visibility options in the visible scene.  Applies to 
 
 - Token Vision
-- Unrestricted Vision Range
+- Global Illumination
 
 ### Notes
 
-- If Token Vision is set, Unrestricted Vision Range is unset (and vice-versa).
+- If Token Vision is set, Global Illumination is unset (and vice-versa).
 - Applies to the scene being viewed, which may not necessarily be the active scene.
 
 ## Conflicts / Known Issues

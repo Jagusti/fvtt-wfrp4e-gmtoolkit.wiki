@@ -20,11 +20,11 @@
   - *Macros*: the Macro Directory, accessed via the Macro Hotbar.
   ![uploads/macro-directory-hotbar.png](uploads/macro-directory-hotbar_0-6.png)
   
-- Non-macro functionality (such as Advantage Automation and the [Token Hud Extensions](Token-Hud-Extensions.md)) is automatically available once the module is enabled (though some may need to be explicitly enabled through Module Settings). 
+- Non-macro functionality (such as [Advantage Automation](Advantage-Handling.md), [Group Tests](Group-Tests.md) and the [Token Hud Extension](Token-Hud-Extensions.md)) is automatically available once the module is enabled (though some may need to be explicitly enabled through Module Settings). 
 
 ## Upgrading
 
-- Revised macros will *not automatically* replace your existing GM Toolkit macros. 
+- Macros that have been changed between updates will *not automatically* replace your existing GM Toolkit macros. 
   - You will need to import updated macros from the Macro Compendium to take advantage of the improvements. 
   - The [Toolkit Maintenance](Toolkit-Maintenance.md) option can handle this straightforwardly, including removing previous versions to avoid conflice and confusion. 
 

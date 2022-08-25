@@ -13,10 +13,9 @@ Multiple options are available to tailor how GM Toolkit supports your gameplay p
 
 [NOTE: Details below are correct for v0.6.0, but need updating]
 
-| Setting                                       | Default | Notes                                                        |
-| --------------------------------------------- | ------- | ------------------------------------------------------------ |
+| Setting | Default | Notes  |
+| --- | --- | --- |
 | Enable Token Hud Extension                    | True    | Players and GMs can show or hide the [Token Hud  Extension](Token-Hud-Extensions.md) on their own client. Enabling make tooltips for attributes and shortcuts for skill and other tests available through the Hud. |
-|
 | Clear Advantage for all tokens                | Always  | This option can reset Advantage for all tokens in the viewed scene, including non-combatants, at the start and/or end of combat. <br />Note, regardless of the option selected, tracked combatants (who appear in the Combat Tracker) always have their Advantage reset to 0 when combat ends.<br />This option works independently of the [Advantage macros](Advantage-Suite.md). |
 | Pull Everyone to Scene                        | Never   | Applies to the [Pull Everyone to Scene](Pull-Everyone-to-Scene.md()) macro only. Optionally activates the scene after pull. |
 | Add XP                                        | 20      | Used with the [Add XP macro](Add-XP,md). This sets the default amount to add to characters when the macro is run. |
