@@ -51,4 +51,4 @@ For previous versions, you should use:
   - [Toggle Scene Vision and Light](toggle-scene-vision-and-light)
   - [Toggle Compendium Pack Visibility](toggle-compendium-pack-visibility)
 
-Macro icons are adapted from [game-icons.net](https://game-icons.net).
+Icons for macros and table content are adapted from [game-icons.net](icons).

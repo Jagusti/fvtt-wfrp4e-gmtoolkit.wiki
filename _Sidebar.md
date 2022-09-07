@@ -34,6 +34,7 @@
 - [Group Selection](group-selection)
 - [Settings](settings)
 - [Styling](styling)
+- [Icons](icons)
 
 ## Reference
 - [Code Repository](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/) 
