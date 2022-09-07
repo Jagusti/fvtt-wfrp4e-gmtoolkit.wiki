@@ -6,12 +6,17 @@
 
 ## Features
 - [Advantage Handling](advantage-handling) 
-- Macros
+- [Damage Console](damage-console)
+- [Group Test](group-test)
+- [Token Hud Extensions](token-hud-extensions) 
+
+### Macros
   - [Add XP](add-xp)
   - [Advantage Macros](advantage-handling#macros)
   - [Check Conditions](check-conditions)
   - [GM Toolbox](macro-toolbox)
   - [Group Test](group-test)
+  - [Launch Damage Console](launch-damage-console)
   - [Pull Everyone to Scene](pull-everyone-to-scene)
   - [Reset Fortune](reset-fortune)
   - [Send Dark Whispers](send-dark-whispers)
@@ -20,8 +25,9 @@
   - [Simply d100](simply-d100)
   - [Toggle Scene Vision and Light](toggle-scene-vision-and-light)
   - [Toggle Compendium Pack Visibility](toggle-compendium-pack-visibility)
+
+### Utilities
 - [Spectators](spectators) 
-- [Token Hud Extensions](token-hud-extensions) 
 - [Toolkit Maintenance](toolkit-maintenance)
 
 ## Other
