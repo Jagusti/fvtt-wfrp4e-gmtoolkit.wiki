@@ -27,6 +27,9 @@
 - Macros that have been changed between updates will *not automatically* replace your existing GM Toolkit macros. 
   - You will need to import updated macros from the Macro Compendium to take advantage of the improvements. 
   - The [Toolkit Maintenance](Toolkit-Maintenance.md) option can handle this straightforwardly, including removing previous versions to avoid conflict and confusion. 
+- Note: **hotbar shortcuts** may be deleted when using Toolkit Maintenance. 
+  - Replace these by dragging and dropping from the `GM Toolkit` `Macro Directory` to ensure they point to the latest versions. 
+  - If macro shortcuts are *not* deleted automatically, be sure you don't have older copies of macros with the same names outside of the GM Toolkit folder. 
 
 ## Module Settings
 
