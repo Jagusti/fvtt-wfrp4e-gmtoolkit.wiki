@@ -23,5 +23,5 @@ There are no user configuration options for this macro.
 
 ## History
 
-- Version 0.9.3. Added localization for macro names. Fix 
+- Version 0.9.3. Added localization for macro names. 
 - Version 0.8.0. Introduce GM Toolbox macro.
