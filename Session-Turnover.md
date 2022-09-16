@@ -51,6 +51,7 @@ The XP related options in Session Management Settings are used as part of the Ad
 
 ## History
 
+- Version 6.0.1 Pause game for players as well as GM
 - Version 0.9.3. Resolve conflict with Advanced Macros. 
 - Version 0.8. Rename from End of Session Routine to Session Turnover. Add session reference and holding page options. 
 - Verion 0.6. Introduce End of Session Routine. 
