@@ -25,7 +25,7 @@ Automation is handled slightly differently depending on whether Group Advantage 
 - **Opposed Tests**, regardless of applying damage. 
   - A new module setting is added to automate Advantage handling when winning or losing opposed tests. This is separate to the Outmanoeuvring setting.
   - *Group Advantage is disabled:* Advantage is increased for the winner and cleared for the loser. 
-  - *Group Advantage is enabled:* Advantage is increased for the winner only.  
+  - *Group Advantage is enabled:* Advantage is increased for the attacker's group only if they win the Opposed Test. No change is made to the defender's group pool.
   - No damage needs to have been applied, so this iteration covers situations where a character successfully Dodges or otherwise uses a non-damaging skill to successfully oppose. 
   - Changes are applied as soon as the defender rolls. Be aware that updates may therefore be duplicated if the roll is edited or re-rolled by using Fortune or Dark Deal.
 - **Suffering a new Condition** during combat (WFRP p167).
@@ -76,6 +76,9 @@ None.
 
 ## History
 
+- Version 6.0.1. Prevent cap on advantage gain if using Group Advantage. Fixed error when applying damage or making ranged attacks outside of combat when using group advantage. 
+- Version 6.0.0. Prevent advantage gain if not initiating attack when using Group Advantage. 
+- Version 0.9.5. Add compatibility with FVTT v10 and WFRP4e v6.
 - Version 0.9.4. Add compatibiilty with Group Advantage automation. 
 - Version 0.9.3. Extend automation to cover outmanouevring and losing momentum. Restrict Advantage changes to actors in active combat. 
 - Version 0.8.0. Introduce damage and opposed test automation.
