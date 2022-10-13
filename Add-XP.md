@@ -43,7 +43,7 @@ Notes:
 
 ## Conflicts / Known Issues
 
-None.
+* [#201](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/issues/201) Add XP uses default group for Group Test rather than Session Turnover
 
 ## Source
 - [Script](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/scripts/macros/add-xp.js).
@@ -51,6 +51,7 @@ None.
 
 ## History
 
+- Version 0.9.5. Add compatibility with FVTT v10 and WFRP4e v6.
 - Version 0.9.4. Convert to using GM Toolkit groups functionality: enforces requirement for characters to be assigned to players.
 - Version 0.9.3. Fix compatibility with Advanced Macros module. 
 - Version 0.8. Add reason for experience, including session reference and date parameters. Moved configuration options to Session Management Settings. Removed need to target tokens, and only apply changes to player-assigned characters. List affected characters in dialog prior. Consolidated reporting message to single GM whisper in chat.
