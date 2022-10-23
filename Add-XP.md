@@ -43,7 +43,7 @@ Notes:
 
 ## Conflicts / Known Issues
 
-* [#201](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/issues/201) Add XP uses default group for Group Test rather than Session Turnover
+* None
 
 ## Source
 - [Script](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/scripts/macros/add-xp.js).
@@ -51,6 +51,7 @@ Notes:
 
 ## History
 
+- Version 6.1.0. Use default group setting for Session Turnover rather than Group Tests. [#201](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/issues/201)
 - Version 0.9.5. Add compatibility with FVTT v10 and WFRP4e v6.
 - Version 0.9.4. Convert to using GM Toolkit groups functionality: enforces requirement for characters to be assigned to players.
 - Version 0.9.3. Fix compatibility with Advanced Macros module. 
