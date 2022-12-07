@@ -29,7 +29,7 @@ Automation is handled slightly differently depending on whether Group Advantage 
   - No damage needs to have been applied, so this iteration covers situations where a character successfully Dodges or otherwise uses a non-damaging skill to successfully oppose. 
   - Changes are applied as soon as the defender rolls. Be aware that updates may therefore be duplicated if the roll is edited or re-rolled by using Fortune or Dark Deal.
 - **Suffering a new Condition** during combat (WFRP p167).
-  - This is not applied to Foundry status 'conditions' such as Dead, Grappling and Fear.
+  - This is not applied to Foundry status 'conditions' such as Dead, Grappling, Fear and Engaged.
   - *Group Advantage is disabled:* Advantage is cleared when a new condition is added to a character. In the case of stackable conditions (such as Bleeding), the Advantage loss is not re-applied if the character already has an instance of the condition.  
   - *Group Advantage is enabled:* No change is made to Advantage.
 ### Assisted Handling
@@ -76,6 +76,7 @@ None.
 
 ## History
 
+- Version 6.#.#. Prevent advantage loss when gaining the Engaged 'condition'.
 - Version 6.0.1. Prevent cap on advantage gain if using Group Advantage. Fixed error when applying damage or making ranged attacks outside of combat when using group advantage. 
 - Version 6.0.0. Prevent advantage gain if not initiating attack when using Group Advantage. 
 - Version 0.9.5. Add compatibility with FVTT v10 and WFRP4e v6.
