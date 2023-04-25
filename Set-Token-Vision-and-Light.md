@@ -23,7 +23,7 @@ Opens a dialog for quickly changing vision and lighting parameters of the select
 | --- | --- | --- | 
 | Normal       | 5                      | Default distance can be adjusted by GM in module settings. |
 | Blinded      | 1                      | Range is applied assuming the character is exposed to dazzling blindness conditions. True blindness may be better represented with the `No Vision` option. |
-| Night Vision | 20 per Rank + DimLight | WFRP4e p141 and p339. Described as clear visibility. Range is set based on 20 yards per Talent Rank, plus available light source to reflect effective extension of illumination distance of light sources. <br /> Night Vision requires that Darkness Level in the scene is at less than 100% or the token is emitting light (DimLight > 0) or global illumination is on for the scene (or any combination of these conditions). <br /> Vision Mode: monochromatic. Colour: #006080. |
+| Night Vision | 20 per Rank + DimLight | WFRP4e p141 and p339. Described as clear visibility. Range is set based on 20 yards per Talent Rank, plus available light source to reflect effective extension of illumination distance of light sources. <br /> Night Vision requires that Darkness Level in the scene is at less than 100% or the token is emitting light (DimLight > 0) or global illumination is on for the scene (or any combination of these conditions). <br /> Vision Mode: basic. Colour: null. |
 | Dark Vision  | 120                    | WFRP4e p339. Equivalent to daylight. Default distance can be adjusted by GM in module settings. |
 | No Vision    | 0                      | For use in pitch dark situations without ambient light. Clears token light emission ranges as well as sight. |
 
@@ -36,15 +36,15 @@ Opens a dialog for quickly changing vision and lighting parameters of the select
 
 | Source                     | Light | Animation | Colour | Reference / Notes                                            |
 | :------------------------- | ---------------------- | ---------------------- | ---------------------- | ---------------------- |
-| Matches | Dim Radius: 5<br />Bright Radius: 2 | type: “torch”, <br />intensity: 3,<br />speed: 8 | colour: #ffaa00<br />intensity: 0.2 | Matches are available as trappings for various careers, but no lighting information is provided in the standard rules. |
-| Candle                     | Dim Radius: 10<br />Bright Radius: 5 | type: “torch”, <br />intensity: 8,<br />speed: 8 | colour: #ffaa00<br />intensity: 0.3 | WFRP4e p309.                                                 |
-| Davrich Lamp               | Dim Radius: 10<br />Bright Radius: 5                         | type: “torch”, <br />intensity: 4,<br />speed: 4 | colour: #ffaa00<br />intensity: 0.4 | WFRP4e p309. Same range as *Candle*, with bright flare in explosive gases. |
-| Torch                      | Dim Radius: 15<br />Bright Radius: 7.5                       | type: “torch”, <br />intensity: 7,<br />speed: 7    | colour: #ffaa00<br />intensity: 0.5  | Not defined.(*) Assumed to be between *Lantern* and *Candle*, based on Petty Magic *Light* spell description. |
-| Lantern                | Dim Radius: 20<br />Bright Radius: 10 | type: “torch”, <br />intensity: 1,<br />speed: 2 | colour: #ffcc66<br />intensity: 0.7 | WFRP4e p309.                                                 |
-| Storm Lantern (Broadbeam) | Dim Radius: 20<br />Bright Radius: 10 | type: “torch”, <br />intensity: 1,<br />speed: 1 | colour: #ffcc66<br />intensity: 0.5 | WFRP4e p309.                                                 |
-| Storm Lantern (Narrowbeam) | Dim Radius: 30<br />Bright Radius: 20<br />Emission Angle: 60 | type: “torch”, <br />intensity: 1,<br />speed: 1 | colour: #ffcc66<br />intensity: 0.7 | WFRP4e p309.                                                 |
-| Light (Petty Magic)    | Dim Radius: 15<br />Bright Radius: 7.5 | type: “torch”, <br />intensity: 1,<br />speed: 1 | colour: #99ffff <br />intensity: 0.5 | WFRP4e p241. Same range as *Torch* by default. Intensity can be increased or decreased to *Lantern* or *Candle*. |
-| Witchlight             | Dim Radius: 20<br />Bright Radius: 10 | type: “chroma”, <br />intensity: 6,<br />speed: 2 | colour: #99ffff<br />intensity: 0.7 | WFRP4e p234. No range specified. Assumed as equivalent to a *lantern* based on description of a “glow” as bright as a “bonfire”. |
+| Matches | Dim Radius: 5<br />Bright Radius: 2 | type: “flame”, <br />intensity: 4,<br />speed: 4 | colour: #ffaa00<br />alpha: 0.1 | Matches are available as trappings for various careers, but no lighting information is provided in the standard rules. |
+| Candle                     | Dim Radius: 10<br />Bright Radius: 5 | type: “flame”, <br />intensity: 3,<br />speed: 3 | colour: #ffaa00<br />alpha: 0.2
+| Davrich Lamp               | Dim Radius: 10<br />Bright Radius: 5                         | type: “torch”, <br />intensity: 2,<br />speed: 2 | colour: #ffaa00<br />alpha: 0.5 | WFRP4e p309. Same range as *Candle*, with bright flare in explosive gases. |
+| Torch                      | Dim Radius: 15<br />Bright Radius: 7.5                       | type: “torch”, <br />intensity: 3,<br />speed: 3    | colour: #ffaa00<br />alpha: 0.3  | Not defined.(*) Assumed to be between *Lantern* and *Candle*, based on Petty Magic *Light* spell description. |
+| Lantern                | Dim Radius: 20<br />Bright Radius: 10 | type: “torch”, <br />intensity: 1,<br />speed: 2 | colour: #ffcc66<br />alpha: 0.4 | WFRP4e p309.                                                 |
+| Storm Lantern (Broadbeam) | Dim Radius: 20<br />Bright Radius: 10 | type: “torch”, <br />intensity: 3,<br />speed: 3 | colour: #ffcc66<br />alpha: 0.4 | WFRP4e p309.                                                 |
+| Storm Lantern (Narrowbeam) | Dim Radius: 30<br />Bright Radius: 20<br />Emission Angle: 60 | type: “torch”, <br />intensity: 3,<br />speed: 3 | colour: #ffcc66<br />alpha: 0.6 | WFRP4e p309.                                                 |
+| Light (Petty Magic)    | Dim Radius: 15<br />Bright Radius: 7.5 | type: “torch”, <br />intensity: 1,<br />speed: 1 | colour: #99ffff <br />alpha: 0.5 | WFRP4e p241. Same range as *Torch* by default. Intensity can be increased or decreased to *Lantern* or *Candle*. |
+| Witchlight             | Dim Radius: 20<br />Bright Radius: 10 | type: “chroma”, <br />intensity: 4,<br />speed: 2 | colour: #99ffff<br />alpha: 0.4 | WFRP4e p234. No range specified. Assumed as equivalent to a *lantern* based on description of a “glow” as bright as a “bonfire”. |
 | Glowing Skin               | Dim Radius: 10<br />Bright Radius: 3 | type: “torch”, <br />intensity: 5,<br />speed: 5 | colour: #ffbd80<br />intensity: | WFRP4e p184. Same range as a *Candle*.                       |
 | Ablaze                 | Dim Radius: 15<br />Bright Radius: 7.5 | type: “torch”, <br />intensity: 9,<br />speed: 5 | colour: #ff7733<br />intensity: 0.5 | WFRP4e p167. No range specified. Assumed as equivalent to a *Torch*. No allowance made for size of affected character or number of *Ablaze* conditions in effect. |
 | Pha’s Protection           | Dim Radius: WP Bonus<br />Bright Radius: WP Bonus | type: “sunburst”, <br />intensity: 4,<br />speed: 4 | colour: #ffddbb<br />intensity: 0.6 | WFRP4e p253. Range based on caster’s Willpower Bonus. |
@@ -55,11 +55,12 @@ Opens a dialog for quickly changing vision and lighting parameters of the select
 ## Conflicts / Known Issues
 
 - `No Vision` sets vision distance to 0 yards, but any light source / emit value the token has (or that is in line of sight) will still provide illumination that the player will be able to see. 
-- The native Foundry `Transition to Darkness` button will  progress the scene's Darkness Level to 100%. This will be too dark for Night Vision to be applied unless the token has a light (characterised by a DimLight value > 0) or global illumination is on. 
+- The native Foundry `Transition to Darkness` button will progress the scene's Darkness Level to 100%. This will be too dark for Night Vision to be applied unless the token has a light (characterised by a DimLight value > 0) or global illumination is on. 
 
 ## Notes
 - [Source](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/scripts/macros/set-token-vision-light.js).
 
 ## History
+- Version 6.0.3. FVTT 10.291. Improvements to effect presentation. 
 - Version 0.9.5. FVTT 10 compatibility. Sight Range replaces dimSight and brightSight. Add Vision Mode support.
 - Version 0.1. Initial release. 
