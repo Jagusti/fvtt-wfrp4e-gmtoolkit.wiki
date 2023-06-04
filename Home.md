@@ -17,8 +17,10 @@ Features include (but not only):
 
 
 Version 6.x requires
-- [Foundry VTT](https://foundryvtt.com): 10.284 or higher 
-- [WFRP4e for FVTT](https://foundryvtt.com/packages/wfrp4e/): 6.1.2 or higher
+- [Foundry VTT](https://foundryvtt.com): 
+  - 10.291
+  - 11.300 or higher
+- [WFRP4e for FVTT](https://foundryvtt.com/packages/wfrp4e/): 6.5.7 or higher
 
 For previous versions, you should use:
 
@@ -38,6 +40,7 @@ For previous versions, you should use:
 ### Macros
   - [Add XP](add-xp)
   - [Advantage Macros](advantage-handling#macros)
+  - Change Scene to Yards
   - [Check Conditions](check-conditions)
   - [GM Toolbox](macro-toolbox)
   - [Group Test](group-test)
