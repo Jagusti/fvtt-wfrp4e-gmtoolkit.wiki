@@ -1,6 +1,6 @@
 ## Getting Started
 - [Installation](getting-started)
-- [Manifest](https://raw.githubusercontent.com/Jagusti/fvtt-wfrp4e-gmtoolkit/master/module.json)
+- [Manifest](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/releases/latest/download/module.json)
 - [Requirements](home#requirements)
 - [Conflicts](conflicts)
 
