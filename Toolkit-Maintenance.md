@@ -18,11 +18,12 @@ Launch the maintenance dialog from the option in module settings to `Update GM T
 
 ## Conflicts / Known Issues
 
-* None
+* No compendium content is shown if no corresponding imported content is present.
+* Compendium document flags are not always updated since moving to LevelDB format. This makes version comparison less unreliable. 
 
 ## Source
 - NA
 
 ## History
-
+- Version 7.1.1. FVTT v12 Compatibility.
 - Version 0.9.3. Introduce Content Maintenance. 
