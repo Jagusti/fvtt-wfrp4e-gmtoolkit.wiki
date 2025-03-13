@@ -61,6 +61,7 @@ Opens a dialog for quickly changing vision and lighting parameters of the select
 - [Source](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/scripts/macros/set-token-vision-light.js).
 
 ## History
+- Version 8.1.0. Convert to DialogV2. Refactor structure and use system utilities to find vision related items on actors. 
 - Version 7.0.0. FVTT 12 compatibility.
 - Version 6.0.3. FVTT 10.291. Improvements to effect presentation. 
 - Version 0.9.5. FVTT 10 compatibility. Sight Range replaces dimSight and brightSight. Add Vision Mode support.
