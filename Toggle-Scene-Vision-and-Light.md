@@ -16,5 +16,5 @@ Toggles lighting and visibility options in the visible scene.  Applies to
 
 ## Notes
 
-- [Source](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/scripts/macros/toggle-scene-token-vision-light.js).
+- [Source](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/release/scripts/macros/toggle-scene-vision-light.js).
 
