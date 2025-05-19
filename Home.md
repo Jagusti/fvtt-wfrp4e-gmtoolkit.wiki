@@ -7,7 +7,7 @@ Features include (but not only):
 * Rolling secret group skill tests 
 * Dealing out non-combat damage to multiple actors and vehicles
 * Managing session turnover admin (including adding Experience Points and resetting Fortune)
-* Extending the Token Hud (to access key attributes and skills without opening the character sheet)
+* ~~Extending the Token Hud (to access key attributes and skills without opening the character sheet)~~ 
 
 ## References
 
@@ -16,9 +16,9 @@ Features include (but not only):
 **Requirements**
 
 
-Version 8.x.x requires
-- [Foundry VTT](https://foundryvtt.com): 12.331
-- [WFRP4e for FVTT](https://foundryvtt.com/packages/wfrp4e/): 8.0.2
+Version 9.x.x requires
+- [Foundry VTT](https://foundryvtt.com): 13.342
+- [WFRP4e for FVTT](https://foundryvtt.com/packages/wfrp4e/): 9.0.6
 
 **Project:** [Code Repository](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/) | [Issues](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/issues) | [Roadmap](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/milestones) | [Changelog](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/CHANGELOG.md)
 
@@ -28,14 +28,13 @@ Version 8.x.x requires
 - [Advantage Handling](advantage-handling) 
 - [Damage Console](damage-console)
 - [Group Test](group-test)
-- [Token Hud Extensions](token-hud-extensions) 
+- [Token Hud Extensions](token-hud-extensions) - disabled in v9
 
 ### Macros
 - [Add XP](add-xp)
 - [Advantage Macros](advantage-handling#macros)
 - Change Scene to Yards
 - [Check Conditions](check-conditions)
--  [GM Toolbox](macro-toolbox)
 - [Group Test](group-test)
 - [Launch Damage Console](launch-damage-console)
 - [Pull Everyone to Scene](pull-everyone-to-scene)
@@ -46,5 +45,6 @@ Version 8.x.x requires
 - [Simply d100](simply-d100)
 - [Toggle Scene Vision and Light](toggle-scene-vision-and-light)
 - [Toggle Compendium Pack Visibility](toggle-compendium-pack-visibility)
+- [Toolboxes](macro-toolbox): discrete quick menus for Canvas, Combat and Session macros
 
 Icons for macros and table content are adapted from [game-icons.net](icons).
