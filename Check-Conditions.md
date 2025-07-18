@@ -4,7 +4,7 @@ Process end of round condition checks. Automatically handle removal of Surprised
 
 ### Macro
 
-- Makes Endurance tests for all tokens with Stunned and Poisoned conditions, removing conditions if successful. 
+- Makes Endurance tests for all tokens with Poisoned conditions, removing conditions if successful. 
 - Makes Cool tests for tokens with Broken conditions, removing conditions if successful. The Roll Dialog is shown so the correct difficulty can be set according to the situation. 
 - Removes Surprised condition.
 - Applies Ablaze damage, including to vehicles.
