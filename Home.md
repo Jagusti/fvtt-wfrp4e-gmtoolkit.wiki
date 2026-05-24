@@ -16,9 +16,9 @@ Features include (but not only):
 **Requirements**
 
 
-Version 9.x.x requires
-- [Foundry VTT](https://foundryvtt.com): 13.346
-- [WFRP4e for FVTT](https://foundryvtt.com/packages/wfrp4e/): 9.1.3
+Version 9.2.x requires
+- [Foundry VTT](https://foundryvtt.com): 13.346 or 14.363
+- [WFRP4e for FVTT](https://foundryvtt.com/packages/wfrp4e/): 9.6.1
 
 **Project:** [Code Repository](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/) | [Issues](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/issues) | [Roadmap](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/milestones) | [Changelog](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/CHANGELOG.md)
 
