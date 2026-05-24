@@ -1,6 +1,6 @@
 ## What this does 
 
-Process end of round condition checks. Automatically handle removal of Surprised condition, tests to remove Poisoned, Stunned and Broken conditions, and Ablaze damage (including to vehicles).
+Process end of round condition checks. Automatically handle removal of Surprised condition, tests to remove Poisoned and Broken conditions, and Ablaze damage (including to vehicles).
 
 ### Macro
 
@@ -32,3 +32,5 @@ There are no user settings for this macro.
 
 - Version 9.1.0. Remove support for Stunned condition check which is [now handled](https://redirect.github.com/moo-man/WFRP4e-FoundryVTT/pull/2507) by the WFRP4e system.
 - Version 0.9.4-1. Introduce Check Conditions macro.
+- Version 9.0.0. Restore dialog bypass for WFRP4e v9.
+- Version 9.1.0. Remove check for Stunned condition (handled by system since WFRP4e 9.1.3).   

@@ -112,3 +112,4 @@
 
 ## History
 - Version 0.7.0. Vehicle actors are handled separately to character, npc and creature actors. 
+- Version 9.0.6. Disabled following migration to AppV2.

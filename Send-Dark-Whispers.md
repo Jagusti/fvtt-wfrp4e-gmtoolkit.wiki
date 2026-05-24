@@ -39,3 +39,5 @@ Source
 - Version 0.6.2. Initial release. 
 - Version 0.7.0. Only player characters can be sent whispers, rather than player controlled vehicle or creature actors. 
 - Version 0.9.0. Replaced system table with Foundry RollTable. The 'Dark Whispers' table needs to be imported from the GM Toolkit RollTable compendium. 
+- Version 8.1.0
+- Version 9.0.0. Make compatible with WFRP4e v9.

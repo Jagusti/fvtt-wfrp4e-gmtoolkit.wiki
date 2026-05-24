@@ -17,7 +17,7 @@ Automation is handled slightly differently depending on whether Group Advantage 
 
 #### Automation Scenarios
 
-- **Outmanoeuvring**, where an opponent is wounded without engaging in an Opposed Test during combat. (WFRP p164). 
+- **Outmanoeuvring**, where an opponent is wounded without engaging in an Opposed Test during combat. (WFRP4e CRB p164). 
   - In Foundry, tests should be targeted and handled as unopposed. 
   - The advantage updates are made only when using an Apply Damage option by right-clicking the results card in the chat log (if enabled in settings). 
   - *Group Advantage is disabled:* Advantage is increased for the winner and cleared for the loser. 
@@ -28,13 +28,13 @@ Automation is handled slightly differently depending on whether Group Advantage 
   - *Group Advantage is enabled:* Advantage is increased for the attacker's group only if they win the Opposed Test. No change is made to the defender's group pool.
   - No damage needs to have been applied, so this iteration covers situations where a character successfully Dodges or otherwise uses a non-damaging skill to successfully oppose. 
   - Changes are applied as soon as the defender rolls. Be aware that updates may therefore be duplicated if the roll is edited or re-rolled by using Fortune or Dark Deal.
-- **Suffering a new Condition** during combat (WFRP p167).
+- **Suffering a new Condition** during combat (WFRP4e CRB p167).
   - This is not applied to Foundry status 'conditions' such as Dead, Grappling, Fear and Engaged.
   - *Group Advantage is disabled:* Advantage is cleared when a new condition is added to a character. In the case of stackable conditions (such as Bleeding), the Advantage loss is not re-applied if the character already has an instance of the condition.  
   - *Group Advantage is enabled:* No change is made to Advantage.
 ### Assisted Handling
 
-- **Losing momentum**  to easily reduce combatant Advantage when it has not been accrued in a round (WFRP p164). 
+- **Losing momentum**  to easily reduce combatant Advantage when it has not been accrued in a round (WFRP4e CRB p164). 
   - *Group Advantage is disabled:* 
     - A new module setting is added to enable or disable dialog prompt at the end of each combat round that allows GMs to see who has last momentum and to select which combatants should lose Advantage.
     - Characters who have not increased Advantage since the start of the round are pre-selected to lose 1 Advantage. 
@@ -83,3 +83,4 @@ None.
 - Version 0.9.4. Add compatibiilty with Group Advantage automation. 
 - Version 0.9.3. Extend automation to cover outmanouevring and losing momentum. Restrict Advantage changes to actors in active combat. 
 - Version 0.8.0. Introduce damage and opposed test automation.
+- Version 9.1.1. Apply advantage correctly when Dual Wielding. 

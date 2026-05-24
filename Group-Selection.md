@@ -26,6 +26,9 @@ A standard utility `getGroup()` is available for group selection, to be used by 
 There are no user configuration options for this utility. 
 
 However, settings that leverage the functionality include: 
+- Session Management: Default Group Selection (party (default), company). Used for Add XP and Reset Fortune, which can be executed independently or through the Session Turnover macro.
+- Group Test: Default Party Group Selection (party (default), company). Sets default pre-selection to make secret or prompted Group Tests.
+- Dark Whispers: Default Group Selection (party (default), company). Sets default pre-selection to Send Dark Whispers.
 
 
 ## Conflicts / Known Issues

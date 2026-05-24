@@ -25,3 +25,4 @@ There are no user configuration options for this macro.
 
 - Version 0.9.3. Added localization for macro names. 
 - Version 0.8.0. Introduce GM Toolbox macro.
+- Version 9.0.0. Extend Toolboxes to support Settings. Add streamlined quick launch menus for canvas, combat and session related macros and settings.

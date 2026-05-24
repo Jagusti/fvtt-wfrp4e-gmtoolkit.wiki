@@ -26,3 +26,6 @@ Adds options to optionally activate the scene:
 [Source](https://github.com/Jagusti/fvtt-wfrp4e-gmtoolkit/blob/master/scripts/macros/pull-everyone-to-scene.js)
 
 
+## History
+
+- Version 9.0.0. Updated for FVTT v13 compatibility.
